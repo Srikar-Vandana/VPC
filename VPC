@@ -1,0 +1,18 @@
+VPC:
+
+1] Create vpc -> 10.0.0.0/16 -> create igw -> action attach -> create 2 subnets 10.0.0.0/24 -> create route table and edit routes 0000 and select igw -> save
+2] edit subnet associatons -> Now same do that in ohio region [Ohio vpc - 20.0.0.0/16]
+3] N.virginia create peering connection -> in n.virginia select and copy vpc id -> Go to ohio and accept -> In ohio route table edit routes give virginia ip address [10.0.0.0/16] -> same do in n.virginia -> In 2 regions create ec2 instance [security group all impv4] -> 
+CLI:
+passwd root
+vim /etc/ssh/sshd_config
+systemctl start sshd
+systemctl enable sshd
+ping 10.0.0[private ip of other region]
+touch srikar.txt
+scp srikar.txt root@10.0.0.151:/tmp
+cd /mnt
+ll
+
+Same in ohio cli
+
